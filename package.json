@@ -10,7 +10,7 @@
   "license": "MIT",
   "devDependencies": {},
   "dependencies": {
-    "glob": "^7.1.6"
+    "glob": "^13.0.6"
   },
   "private": false
 }
